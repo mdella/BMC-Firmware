@@ -1,8 +1,8 @@
 ###########################################################
 # turing pi CLI
 ###########################################################
-TPI_VERSION:= eb92f03e9b82ce3c3f35598d7255302e726556d7
-TPI_SITE = $(call github,excavador-turing,tpi,$(TPI_VERSION))
+TPI_VERSION:= 7d34ce15437c9f618bc80c256a74b285f0cdb2df
+TPI_SITE = $(call github,mdella,tpi,$(TPI_VERSION))
 TPI_LICENSE = Apache-2.0
 TPI_LICENSE_FILES = LICENSE
 # native-tls means openssl-sys, which links the target libopenssl through
