@@ -193,7 +193,7 @@ jobs:
         id: name
         run: |
           id=$(sh scripts/toolchain-id.sh)
-          echo "image=ghcr.io/${{ github.repository_owner }}/bmc-toolchain:tc-${id}" >> "$GITHUB_OUTPUT"
+          echo "image=ghcr.io/excavador-turing/bmc-toolchain:tc-${id}" >> "$GITHUB_OUTPUT"
           echo "toolchain id: ${id}"
 
       # Anonymous, deliberately: the same answer for an own run and a fork's.
