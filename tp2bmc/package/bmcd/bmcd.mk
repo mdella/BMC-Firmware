@@ -3,8 +3,8 @@
 # bmcd
 ###########################################################
 
-BMCD_VERSION = 6d5aba805de6863fa608890783f6c604c18e4a05
-BMCD_SITE = $(call github,excavador-turing,bmcd,$(BMCD_VERSION))
+BMCD_VERSION = bdfebce99383d577b04745ef43b1b8ce2d0b5d25
+BMCD_SITE = $(call github,mdella,bmcd,$(BMCD_VERSION))
 BMCD_LICENSE = Apache-2.0
 BMCD_LICENSE_FILES = LICENSE
 # host-pkgconf explicitly: with per-package directories only declared

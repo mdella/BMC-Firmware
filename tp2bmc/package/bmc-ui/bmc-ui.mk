@@ -3,8 +3,8 @@
 # bmc-ui
 ###########################################################
 
-BMC_UI_VERSION = v4.18.0
-BMC_UI_SITE = https://github.com/excavador-turing/BMC-UI/releases/download/$(BMC_UI_VERSION)
+BMC_UI_VERSION = power-restore-test-1
+BMC_UI_SITE = https://github.com/mdella/BMC-UI/releases/download/$(BMC_UI_VERSION)
 BMC_UI_LICENSE = GPL-2.0
 BMC_UI_LICENSE_FILES = LICENSE
 # The tree is replaced, not added to. A release build starts from an empty
