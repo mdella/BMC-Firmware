@@ -3,7 +3,7 @@
 # bmcd
 ###########################################################
 
-BMCD_VERSION = 4f46ab6b7c453be9ff61d129d80732680f2f0c26
+BMCD_VERSION = bdfebce99383d577b04745ef43b1b8ce2d0b5d25
 BMCD_SITE = $(call github,mdella,bmcd,$(BMCD_VERSION))
 BMCD_LICENSE = Apache-2.0
 BMCD_LICENSE_FILES = LICENSE
